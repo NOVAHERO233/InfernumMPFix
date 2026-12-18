@@ -1,0 +1,8 @@
+displayName = Infernum Multiplayer Sync Fix
+author = NOVAHERO233
+version = 1.0.2
+side = Both
+weakReferences = InfernumMode, CalamityMod, CalamityHunt
+sortAfter = CalamityMod
+sortBefore = CalamityHunt
+buildIgnore = *.tmod, .git\*, .gitignore, README.md, bin\*, obj\*, .vs\*
